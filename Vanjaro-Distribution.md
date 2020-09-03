@@ -1,20 +1,5 @@
-**Note:** Please test your DNN Module on DNN 9.5.0 w/Bootstrap 4 theme for compatibility before evaluating it in Vanjaro.
-
-### Vanjaro Distribution does not ship with following and must be installed separately if needed by your DNN Module:
-
-* Telerik Library
-* HTML Editor Provider 
-* Edit Mode
-
-***
+Vanjaro Platform includes a minimal copy of DNN for optimized and seamless UX. 
 
 
-**2SexyContent:** Module options do not display correctly when UX Manager is open. The module appears to work fine when the UX Manager is closed. 
-
-**DNN Sharp Action Form:** Compatibly issues w/Bootstrap 4
- 
-
-
-
-
-_*This is not an exhaustive list will be continuously updated._
+### What is a minimal copy of DNN? 
+A minimal copy of DNN is simply the DNN Install Package from which all optional extensions are removed that are no longer needed in Vanjaro. These extensions include libraries such as Telerik, KnockoutJS, and so on. A simple [batch file](https://github.com/vanjarosoftware/Vanjaro.Platform/blob/develop/DesktopModules/Vanjaro/UXManager/Library/DoPackages/VanjaroUXManagerLibrary.bat#L417) automates this process. 
