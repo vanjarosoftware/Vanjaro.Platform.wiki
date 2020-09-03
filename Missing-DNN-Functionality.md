@@ -1,4 +1,4 @@
-**Following features are not currently available in alpha 2. We’re working on them:**
+**Following DNN features are not currently available in Vanjaro:**
 
 * Journal & Social Groups
 
