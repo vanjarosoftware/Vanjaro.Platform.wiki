@@ -2,7 +2,7 @@
 ***
 **For New Installations**
 
-Vanjaro Platform includes a minimal copy of DNN* for an optimized and seamless Vanjaro Experience.
+Vanjaro Platform includes a [minimal copy of DNN](https://github.com/vanjarosoftware/Vanjaro.Platform/wiki/Vanjaro-Distribution) for an optimized and seamless Vanjaro Experience.
 
 Minimum requirements and installation steps are identical to [DNN](https://github.com/dnnsoftware/Dnn.Platform) 9.7.0. You may install Vanjaro using [nvQuickSite](https://www.nvquicksite.com) or your preferred method.
 
