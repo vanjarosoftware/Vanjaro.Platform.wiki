@@ -10,4 +10,4 @@ Vanjaro includes a replacement for most DNN features such as Users, Roles, & Ass
 * Social Groups
 * Member Directory
 
-_This is not an comprehensive and list will be continuously updated._
+_This is not a comprehensive and list will be continuously updated._
