@@ -6,6 +6,8 @@ A minimal copy of DNN is simply the DNN Install Package from which all optional 
 
 Vanjaro includes a replacement for most DNN features such as Users, Roles, & Assets Management. The following features are not currently available in Vanjaro:
 
-* Journal & Social Groups
+* Journal
+* Social Groups
+* Member Directory
 
-_This is not an exhaustive list will be continuously updated._
+_This is not an comprehensive and list will be continuously updated._
