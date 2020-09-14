@@ -11,3 +11,11 @@ Vanjaro includes a replacement for most DNN features such as Users, Roles, & Ass
 * Member Directory
 
 _This is not a comprehensive list and will be continuously updated._
+
+### How to upgrade Vanjaro Platform? 
+It's strongly recommended that you backup your entire site prior to performing an upgrade. Make sure both the website files and database is backed up. 
+
+1. Download the latest release of Vanjaro_Platform_x.x.x_**Upgrade**.zip
+2. Extract the contents of the Upgrade package into a folder on your computer 
+3. Copy the files from the extracted package directly over your website
+4. Upgrade your site by browsing to https://www.yoursite.com/install/install.aspx?mode=upgrade
