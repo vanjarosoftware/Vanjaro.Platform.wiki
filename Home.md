@@ -8,6 +8,8 @@ Minimum requirements and installation steps are identical to [DNN](https://githu
 
 Refer to [Installation Video](https://www.youtube.com/watch?v=mezy_YV0acs) for step by step instructions. Be sure to install either [x86 or x64](https://github.com/vanjarosoftware/Vanjaro.Platform/wiki/x86-or-x64-Build) depending on your environment.
 
+Refer to our [Upgrade Guide](https://github.com/vanjarosoftware/Vanjaro.Platform/wiki/Vanjaro-Distribution) to update your Vanjaro Site to the latest version. 
+
 <br />
 
 **For Existing DNN Sites**
