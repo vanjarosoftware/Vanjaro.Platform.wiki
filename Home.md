@@ -12,7 +12,7 @@ Use **Vanjaro Installer** to create your next Vanjaro Site. Refer to [**Vanjaro 
 
 <br />
 
-**Manual Installation:** Minimum requirements and installation steps are identical to [DNN](https://github.com/dnnsoftware/Dnn.Platform). Refer to our [Upgrade Guide](https://github.com/vanjarosoftware/Vanjaro.Platform/wiki/Vanjaro-Distribution) to update your Vanjaro Site to the latest version. 
+**Manual Installation:** Minimum requirements and installation steps are identical to [DNN](https://github.com/dnnsoftware/Dnn.Platform). Refer to our [Upgrade Guide](https://github.com/vanjarosoftware/Vanjaro.Platform/wiki/Vanjaro-Platform) to update your Vanjaro Site to the latest version. 
 
 ## Vanjaro for DNN
 
