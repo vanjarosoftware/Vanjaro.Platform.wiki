@@ -2,4 +2,4 @@ By default, IIS application pools now run in 64 bit mode (x64) unless you specif
 
 
 
-**Vanjaro only 64 bit application pools.**
+**Vanjaro only supports 64 bit application pools.**
